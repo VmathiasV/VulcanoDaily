@@ -1,0 +1,25 @@
+name: VulcanoDaily
+main: net.mathias.vulcanoDaily.VulcanoDailyPlugin
+version: 1.0.0
+api-version: '1.21'
+description: Daily-Reward-System mit Villager-NPC und Hologram
+
+commands:
+  daily:
+    description: Daily-Reward Verwaltung / NPC-Setup
+    usage: /daily npc <spawn|move|remove|tp|info>
+    permission: vulcano.daily.admin
+
+  dailyrewards:
+    description: Öffnet das tägliche Belohnungs-GUI
+    usage: /dailyrewards
+    permission: vulcano.daily.use
+
+permissions:
+  vulcano.daily.admin:
+    description: Zugriff auf alle /daily-Adminbefehle
+    default: op
+
+  vulcano.daily.use:
+    description: Darf tägliche Belohnungen öffnen
+    default: true

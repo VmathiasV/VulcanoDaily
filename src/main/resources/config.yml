@@ -1,0 +1,47 @@
+prefix: "&7[&6&lVulcano&f&lSMP&7] "
+
+settings:
+  cooldown-hours: 24
+  center-on-block: true
+
+  gui-title: "&6&lDaily Belohnung"
+  gui-size: 27
+  gui-spin-ticks: 40
+  gui-step-delay: 3
+
+  holo-lines:
+    - "&6&lDaily Rewards"
+    - "&7Rechtsklick zum Abholen"
+
+rewards:
+  diamonds:
+    material: DIAMOND
+    amount: 3
+    name: "&b&lDaily Diamonds"
+    lore:
+      - "&7Ein paar glänzende Steine für dich."
+    weight: 6
+
+  emeralds:
+    material: EMERALD
+    amount: 5
+    name: "&a&lEmerald Bonus"
+    lore:
+      - "&7Für Handel mit den Dorfbewohnern."
+    weight: 8
+
+  food:
+    material: COOKED_BEEF
+    amount: 32
+    name: "&6Proviant"
+    lore:
+      - "&7Damit du nicht verhungerst."
+    weight: 10
+
+  keys:
+    material: TRIPWIRE_HOOK
+    amount: 2
+    name: "&dCrate Keys"
+    lore:
+      - "&7Benutze sie bei den Crates."
+    weight: 4
